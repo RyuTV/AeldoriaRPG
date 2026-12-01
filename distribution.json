@@ -4275,6 +4275,17 @@
           }
         },
         {
+          "id": "aeldoria.mods:trailmark-1.20.1-forge-1.26.12.1:1.0.0",
+          "name": "Trailmark-1.20.1-forge-1.26.12.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3846634,
+            "MD5": "77cb16038f870193bde95ac5baaa00b4",
+            "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/Trailmark-1.20.1-forge-1.26.12.1.jar",
+            "path": "Trailmark-1.20.1-forge-1.26.12.1.jar"
+          }
+        },
+        {
           "id": "aeldoria.resourcepacks:newaeldoria:1.0.0",
           "name": "NEWAELDORIA",
           "type": "File",
