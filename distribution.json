@@ -4264,6 +4264,17 @@
           }
         },
         {
+          "id": "aeldoria.mods:freerun-1.2.1:1.0.0",
+          "name": "freerun-1.2.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 269463,
+            "MD5": "2370a60e2461f1aa29f6c46b1c7912a9",
+            "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/freerun-1.2.1.jar",
+            "path": "freerun-1.2.1.jar"
+          }
+        },
+        {
           "id": "aeldoria.resourcepacks:newaeldoria:1.0.0",
           "name": "NEWAELDORIA",
           "type": "File",
