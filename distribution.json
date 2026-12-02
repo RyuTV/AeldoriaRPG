@@ -1723,17 +1723,6 @@
           }
         },
         {
-          "id": "aeldoria.mods:extraquests-1.6.2-1.20.1-forge:1.0.0",
-          "name": "ExtraQuests-1.6.2-1.20.1-Forge",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 50279,
-            "MD5": "3dc29abe24edb8a172e6c2798b9d6b95",
-            "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/ExtraQuests-1.6.2-1.20.1-Forge.jar",
-            "path": "ExtraQuests-1.6.2-1.20.1-Forge.jar"
-          }
-        },
-        {
           "id": "aeldoria.mods:falchionmoveset-20.14.0:1.0.0",
           "name": "falchionmoveset-20.14.0",
           "type": "ForgeMod",
@@ -3271,17 +3260,6 @@
             "MD5": "6fc1879f7b95d42cd902a594898aab8c",
             "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/qliphoth_awakening_dimensions-forge1.20.1-1.0.0.jar",
             "path": "qliphoth_awakening_dimensions-forge1.20.1-1.0.0.jar"
-          }
-        },
-        {
-          "id": "aeldoria.mods:questsadditions-1.4.7:1.0.0",
-          "name": "questsadditions-1.4.7",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 112015,
-            "MD5": "285f47b10614f6cb3258ec04df16b44b",
-            "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/questsadditions-1.4.7.jar",
-            "path": "questsadditions-1.4.7.jar"
           }
         },
         {
