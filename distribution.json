@@ -2405,17 +2405,6 @@
           }
         },
         {
-          "id": "aeldoria.mods:legendaryinventory-forge-1.20.1-1.0.0:1.0.0",
-          "name": "legendaryinventory-forge-1.20.1-1.0.0",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 309023,
-            "MD5": "bbc3302e8158a7f00b3c7cd727c46a1e",
-            "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/legendaryinventory-forge-1.20.1-1.0.0.jar",
-            "path": "legendaryinventory-forge-1.20.1-1.0.0.jar"
-          }
-        },
-        {
           "id": "aeldoria.mods:legendarymonsters-2.0.6-mc-1.20.1:1.0.0",
           "name": "legendarymonsters-2.0.6 MC 1.20.1",
           "type": "ForgeMod",
