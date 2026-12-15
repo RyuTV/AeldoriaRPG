@@ -986,17 +986,6 @@
           }
         },
         {
-          "id": "aeldoria.mods:chatanimation-forge-1.20.1-1.1.3:1.0.0",
-          "name": "chatanimation-forge-1.20.1-1.1.3",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 381473,
-            "MD5": "4d20168e4327b7e6357eb108030a0baf",
-            "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/chatanimation-forge-1.20.1-1.1.3.jar",
-            "path": "chatanimation-forge-1.20.1-1.1.3.jar"
-          }
-        },
-        {
           "id": "aeldoria.mods:chloride-forge-mc1.20.1-v1.7.2:1.0.0",
           "name": "chloride-FORGE-mc1.20.1-v1.7.2",
           "type": "ForgeMod",
@@ -2636,17 +2625,6 @@
           }
         },
         {
-          "id": "aeldoria.mods:meteor_shower-0.0.4.2:1.0.0",
-          "name": "meteor_shower-0.0.4.2",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 252389,
-            "MD5": "276986c950f053849f2a2fb1469b88cd",
-            "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/meteor_shower-0.0.4.2.jar",
-            "path": "meteor_shower-0.0.4.2.jar"
-          }
-        },
-        {
           "id": "aeldoria.mods:mg__witchy_stuff-1.0.1-forge-1.20.1:1.0.0",
           "name": "mg__witchy_stuff-1.0.1-forge-1.20.1",
           "type": "ForgeMod",
@@ -3722,17 +3700,6 @@
             "MD5": "f7b8f544ed63020a49d3eec644d485db",
             "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/tooltipoverhaul-forge-1.20.1-1.0.0.jar",
             "path": "tooltipoverhaul-forge-1.20.1-1.0.0.jar"
-          }
-        },
-        {
-          "id": "aeldoria.mods:tooltip_bars-1.0.0:1.0.0",
-          "name": "tooltip_bars-1.0.0",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 25854,
-            "MD5": "de0ae5865ff82e20e0b6a53bd695e8b2",
-            "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/tooltip_bars-1.0.0.jar",
-            "path": "tooltip_bars-1.0.0.jar"
           }
         },
         {
