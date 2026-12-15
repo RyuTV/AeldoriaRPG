@@ -4220,6 +4220,17 @@
           }
         },
         {
+          "id": "aeldoria.mods:immersive_directional_movement-1.0.6-1.20.1-forge:1.0.0",
+          "name": "immersive_directional_movement-1.0.6-1.20.1-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 553576,
+            "MD5": "58cb8d18579f00aac1246a401079fd61",
+            "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/immersive_directional_movement-1.0.6-1.20.1-forge.jar",
+            "path": "immersive_directional_movement-1.0.6-1.20.1-forge.jar"
+          }
+        },
+        {
           "id": "aeldoria.resourcepacks:newaeldoria:1.0.0",
           "name": "NEWAELDORIA",
           "type": "File",
