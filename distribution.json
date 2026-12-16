@@ -3494,17 +3494,6 @@
           }
         },
         {
-          "id": "aeldoria.mods:sols_itemrarity-1.20.1-1.4.0:1.0.0",
-          "name": "sols_itemrarity-1.20.1-1.4.0",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 92440,
-            "MD5": "34e6d82e275f81dbed808b4a8c39adb3",
-            "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/sols_itemrarity-1.20.1-1.4.0.jar",
-            "path": "sols_itemrarity-1.20.1-1.4.0.jar"
-          }
-        },
-        {
           "id": "aeldoria.mods:sophisticatedbackpacks-1.20.1-3.24.9.1391:1.0.0",
           "name": "sophisticatedbackpacks-1.20.1-3.24.9.1391",
           "type": "ForgeMod",
@@ -3689,17 +3678,6 @@
             "MD5": "b482bb69f6cc1bbd95cbb282e4cec24f",
             "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/tombs-1.0.0.jar",
             "path": "tombs-1.0.0.jar"
-          }
-        },
-        {
-          "id": "aeldoria.mods:tooltipoverhaul-forge-1.20.1-1.0.0:1.0.0",
-          "name": "tooltipoverhaul-forge-1.20.1-1.0.0",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 262822,
-            "MD5": "f7b8f544ed63020a49d3eec644d485db",
-            "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/tooltipoverhaul-forge-1.20.1-1.0.0.jar",
-            "path": "tooltipoverhaul-forge-1.20.1-1.0.0.jar"
           }
         },
         {
@@ -4217,17 +4195,6 @@
             "MD5": "77cb16038f870193bde95ac5baaa00b4",
             "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/Trailmark-1.20.1-forge-1.26.12.1.jar",
             "path": "Trailmark-1.20.1-forge-1.26.12.1.jar"
-          }
-        },
-        {
-          "id": "aeldoria.mods:immersive_directional_movement-1.0.6-1.20.1-forge:1.0.0",
-          "name": "immersive_directional_movement-1.0.6-1.20.1-forge",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 553576,
-            "MD5": "58cb8d18579f00aac1246a401079fd61",
-            "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/immersive_directional_movement-1.0.6-1.20.1-forge.jar",
-            "path": "immersive_directional_movement-1.0.6-1.20.1-forge.jar"
           }
         },
         {
