@@ -484,8 +484,8 @@
           "name": "aeldoria-rpg-core-0.5.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 68003286,
-            "MD5": "c585e7d196b4787e61f10841a3882dc9",
+            "size": 68210044,
+            "MD5": "eee2029ea1df5450d6649a23aea254f5",
             "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/aeldoria-rpg-core-0.5.0.jar",
             "path": "aeldoria-rpg-core-0.5.0.jar"
           }
@@ -4195,6 +4195,17 @@
             "MD5": "77cb16038f870193bde95ac5baaa00b4",
             "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/Trailmark-1.20.1-forge-1.26.12.1.jar",
             "path": "Trailmark-1.20.1-forge-1.26.12.1.jar"
+          }
+        },
+        {
+          "id": "aeldoria.mods:foliage-reborn-forge-1.20.1-1.3.0:1.0.0",
+          "name": "foliage-reborn-forge-1.20.1-1.3.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 304808,
+            "MD5": "b4503ef71bbda69f67fd2f3442d029a0",
+            "url": "https://pub-79b82cbc60264b58bdb1b8dbd8680e2a.r2.dev/foliage-reborn-forge-1.20.1-1.3.0.jar",
+            "path": "foliage-reborn-forge-1.20.1-1.3.0.jar"
           }
         },
         {
